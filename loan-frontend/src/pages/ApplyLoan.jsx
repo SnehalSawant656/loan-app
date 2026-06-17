@@ -217,9 +217,6 @@ export default function ApplyLoan() {
                 required
               />
 
-              
-
-
               {errors.tenure && (
                 <small className="text-danger">{errors.tenure}</small>
               )}
@@ -260,8 +257,8 @@ export default function ApplyLoan() {
               {errors.disbursementDate && (
                 <small className="text-danger">{errors.disbursementDate}</small>
               )}
-
-            </div>
+          </div>
+          
 
             {/* Document Upload */}
             <div className="col-md-6">
