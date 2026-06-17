@@ -217,6 +217,8 @@ export default function ApplyLoan() {
                 required
               />
 
+              
+
 
               {errors.tenure && (
                 <small className="text-danger">{errors.tenure}</small>
