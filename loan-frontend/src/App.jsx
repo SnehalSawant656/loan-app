@@ -4,6 +4,7 @@ import Register from './pages/registration';
 import Dashboard from "./pages/Dashboard";
 import ApplyLoan from "./pages/ApplyLoan";
 import './App.css';
+import MyLoans from './pages/MyLoans';
 
 function App() {
   const location = useLocation();
@@ -39,6 +40,7 @@ return (
         <Routes>
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/apply-loan" element={<ApplyLoan />} />
+          <Route path="/my-loans" element={<MyLoans />} />
         </Routes>
       </main>
     )}

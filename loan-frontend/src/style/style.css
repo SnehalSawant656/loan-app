@@ -546,3 +546,10 @@ th {
   opacity: 0.9;
 }
 
+.my-loans-header h4{
+  font-size:20px;
+}
+
+.my-loan-page .badge{
+  font-weight: 500;
+}
